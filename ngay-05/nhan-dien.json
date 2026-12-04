@@ -1,10 +1,12 @@
 {
-  "_ghi_chu": "Bộ nhận diện khởi đầu: chỉ có EMAIL và SDT dạng đơn giản. Nhóm sửa SDT và thêm CCCD, BIEN_SO, STK, THE, HO_TEN, DIA_CHI. Mỗi bộ: loai, mau (danh sách regex Python), diem (0–1), ngu_canh (từ đứng trước làm tăng điểm), loai_tru (từ đứng trước làm giảm điểm), kiem_tra (luhn | ma_tinh_cccd | bỏ trống). Ghi nguồn của mỗi bộ vào ngay-05/lab-5.md.",
+  "_ghi_chu": "Bộ nhận diện: EMAIL, SDT, CCCD, STK, THE, BIEN_SO, HO_TEN, DIA_CHI. Sửa theo issue #6 (định dạng bị sót), #7 (SDT/STK nhầm), #8 (HO_TEN ký tự và xưng hô). Mỗi bộ: loai, mau (danh sách regex Python), diem (0–1), ngu_canh, loai_tru, kiem_tra. Ghi nguồn vào ngay-05/lab-5.md.",
   "nguong": 0.5,
   "nhan_dien": [
     {
       "loai": "EMAIL",
-      "mau": ["[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"],
+      "mau": [
+        "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"
+      ],
       "diem": 0.9,
       "ngu_canh": [],
       "loai_tru": []
@@ -12,56 +14,141 @@
     {
       "loai": "SDT",
       "mau": [
-        "\\b0\\d{9}\\b",
-        "\\b0\\d{3}[. ]\\d{3}[. ]\\d{3}\\b",
-        "\\+84[ ]?\\d{2}[ ]?\\d{3}[ ]?\\d{4}\\b"
+        "(?<![\\d+])0(?:[ .-]?\\d){9}(?!\\d)",
+        "\\+84(?:[ .-]?\\d){9}(?!\\d)"
       ],
       "diem": 0.6,
-      "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ", "số"],
-      "loai_tru": []
+      "ngu_canh": [
+        "số điện thoại",
+        "sđt",
+        "gọi",
+        "liên hệ"
+      ],
+      "loai_tru": [
+        "số tài khoản",
+        "so tai khoan",
+        "stk",
+        "tài khoản ngân hàng",
+        "tai khoan",
+        "số hóa đơn",
+        "so hoa don",
+        "hợp đồng",
+        "hop dong"
+      ]
     },
     {
       "loai": "CCCD",
-      "mau": ["\\b0\\d{11}\\b"],
+      "mau": [
+        "\\b0\\d{11}\\b",
+        "\\b0\\d{2}[ .]\\d{3}[ .]\\d{3}[ .]\\d{3}\\b"
+      ],
       "diem": 0.7,
-      "ngu_canh": ["cccd", "căn cước", "cmnd", "chứng minh"],
-      "loai_tru": ["mã đơn", "mã chuyến", "khiếu nại", "hồ sơ"],
+      "ngu_canh": [
+        "cccd",
+        "căn cước",
+        "cmnd",
+        "chứng minh"
+      ],
+      "loai_tru": [
+        "mã đơn",
+        "ma don",
+        "mã chuyến",
+        "khiếu nại",
+        "khieu nai",
+        "hồ sơ",
+        "ho so"
+      ],
       "kiem_tra": "ma_tinh_cccd"
     },
     {
       "loai": "STK",
-      "mau": ["\\b\\d{10,16}\\b"],
-      "diem": 0.5,
-      "ngu_canh": ["stk", "số tài khoản", "tài khoản ngân hàng", "chuyển tiền", "nhận tiền", "chủ tài khoản"],
-      "loai_tru": ["cccd", "số điện thoại", "mã đơn", "mã giao dịch", "khiếu nại", "hồ sơ"],
+      "mau": [
+        "\\b\\d{10,16}\\b"
+      ],
+      "diem": 0.3,
+      "ngu_canh": [
+        "stk",
+        "số tài khoản",
+        "tài khoản ngân hàng",
+        "chuyển tiền",
+        "nhận tiền",
+        "chủ tài khoản"
+      ],
+      "loai_tru": [
+        "cccd",
+        "số điện thoại",
+        "mã đơn",
+        "mã giao dịch",
+        "khiếu nại",
+        "hồ sơ",
+        "mã thanh toán",
+        "hóa đơn",
+        "hợp đồng",
+        "thẻ"
+      ],
       "kiem_tra": ""
     },
     {
       "loai": "THE",
-      "mau": ["\\b9704[ ]?\\d{4}[ ]?\\d{4}[ ]?\\d{4}\\b"],
-      "diem": 0.8,
-      "ngu_canh": ["thẻ", "card", "visa", "mastercard", "thanh toán thẻ"],
-      "loai_tru": [],
+      "mau": [
+        "\\b9704[ ]?\\d{4}[ ]?\\d{4}[ ]?\\d{4}\\b",
+        "(?<!\\d)\\d(?:[ -]?\\d){12,18}(?!\\d)"
+      ],
+      "diem": 0.6,
+      "ngu_canh": [
+        "thẻ",
+        "card",
+        "visa",
+        "mastercard",
+        "thanh toán thẻ"
+      ],
+      "loai_tru": [
+        "mã giao dịch",
+        "mã thanh toán",
+        "mã đơn",
+        "khiếu nại"
+      ],
       "kiem_tra": "luhn"
     },
     {
       "loai": "BIEN_SO",
       "mau": [
-        "\\b\\d{2}[A-Z][0-9-]{1,2}[.-]\\d{3}[.]\\d{2}\\b",
-        "\\b\\d{2}[A-Z]\\d{1,2}[.-]\\d{5}\\b",
-        "\\b\\d{2}[A-Z]-\\d{3}\\.\\d{2}\\b",
-        "\\b\\d{2}[A-HK-Z]-\\d{3}\\.\\d{2}\\b"
+        "\\b\\d{2}[A-Z]{1,2}\\d?[ -]?\\d{3}\\.\\d{2}\\b",
+        "\\b\\d{2}[A-Z]{1,2}\\d?-\\d{4,5}\\b"
       ],
       "diem": 0.75,
-      "ngu_canh": ["biển số", "xe", "biển xe", "đăng kiểm", "trên xe"],
+      "ngu_canh": [
+        "biển số",
+        "xe",
+        "biển xe",
+        "đăng kiểm",
+        "trên xe"
+      ],
       "loai_tru": []
     },
     {
       "loai": "HO_TEN",
-      "mau": ["\\b[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯĂẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼỀỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ][a-zàáâãèéêìíòóôõùúăđĩũơưăạảấầẩẫậắằẳẵặẹẻẽềềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]+( [A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯĂẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼỀỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ][a-zàáâãèéêìíòóôõùúăđĩũơưăạảấầẩẫậắằẳẵặẹẻẽềềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]+){1,3}\\b"],
+      "mau": [
+        "\\b(?!(?:Khách|Anh|Chị|Em|Ông|Bà|Cô|Chú|Bác|Tài|Chủ|Gửi|Giao|Đón|Tôi)\\b)[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĐĨŨƠƯẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ][a-zàáâãèéêìíòóôõùúýăđĩũơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]+(?: [A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĐĨŨƠƯẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ][a-zàáâãèéêìíòóôõùúýăđĩũơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]+){1,3}\\b"
+      ],
       "diem": 0.4,
-      "ngu_canh": ["tên", "họ tên", "khách hàng", "tài xế", "người dùng", "khách", "anh", "chị", "chủ tài khoản"],
-      "loai_tru": ["thành phố", "quận", "huyện", "tỉnh"]
+      "ngu_canh": [
+        "tên",
+        "họ tên",
+        "khách hàng",
+        "tài xế",
+        "người dùng",
+        "khách",
+        "anh",
+        "chị",
+        "chủ tài khoản"
+      ],
+      "loai_tru": [
+        "thành phố",
+        "quận",
+        "huyện",
+        "tỉnh"
+      ]
     }
   ]
 }
