@@ -1,5 +1,11 @@
 {
   "_ghi_chu": "Toán tử che cho từng loại: giu | xoa | thay | thay:<NHÃN> | che:<n> (giữ n ký tự cuối) | token (mã thay thế ổn định, nối bảng được). Chọn theo người nhận bản đã che: tổng đài viên, nhà khoa học dữ liệu, hay trợ lý AI. Ghi lý do vào ngay-05/lab-5.md.",
   "EMAIL": "thay:<EMAIL>",
-  "SDT": "thay:<SDT>"
+  "SDT": "che:4",
+  "CCCD": "token",
+  "STK": "token",
+  "THE": "che:4",
+  "BIEN_SO": "giu",
+  "HO_TEN": "giu",
+  "DIA_CHI": "thay:<DIA_CHI>"
 }
