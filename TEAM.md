@@ -8,9 +8,9 @@
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công Lab 5 | Phân công Checkpoint 1 |
 |---:|---|---|---|---|---|
-| 1 | @aialphaproduct | | | A · Bộ nhận diện (nhan-dien.json) và chính sách che (chinh-sach-che.json). Đóng issue #6, #7, #8, #9 qua PR #1, #2, #3, #15. F1 trên tập dev đạt 0.97, 0 báo nhầm. | Chưa chốt |
-| 2 | @hann1holic | | | B · Ma trận truy cập và Chặng 3 (commits 48b55e7, b9323dd), siết quyền tối thiểu theo issue #10 (PR #13), điền TEAM.md theo issue #12 (PR #14). | Chưa chốt |
-| 3 | @dungtran16042003-afk | | | C · Phân loại 20 trường và lịch lưu giữ 10 tập (commit 513cb3c), Chặng 4 (commit 1e1b769), xuất bản chat đã che và tổng hợp Chặng 1–2 (commit 34015b0, PR #5), review PR #15. | Chưa chốt |
+| 1 | @aialphaproduct |Lưu Thanh Mỹ |2A202603532| A · Bộ nhận diện (nhan-dien.json) và chính sách che (chinh-sach-che.json). Đóng issue #6, #7, #8, #9 qua PR #1, #2, #3, #15. F1 trên tập dev đạt 0.97, 0 báo nhầm. | Chưa chốt |
+| 2 | @hann1holic | Lê Huy Anh | 2A202603786| B · Ma trận truy cập và Chặng 3 (commits 48b55e7, b9323dd), siết quyền tối thiểu theo issue #10 (PR #13), điền TEAM.md theo issue #12 (PR #14). | Chưa chốt |
+| 3 | @dungtran16042003-afk |Nguyễn Tấn Dũng | 2A202603734| C · Phân loại 20 trường và lịch lưu giữ 10 tập (commit 513cb3c), Chặng 4 (commit 1e1b769), xuất bản chat đã che và tổng hợp Chặng 1–2 (commit 34015b0, PR #5), review PR #15. | Chưa chốt |
 
 Phân công và vai ở trên khớp với các commit, issue và pull request thật của từng thành viên trong repo.
 
