@@ -40,8 +40,8 @@ Bản cuối trên tập dev: F1 bằng 1.00 cho cả bảy loại nhóm đã l�
 | Y01 | CẤP | Đồng ý. Tổng đài cần tên và số điện thoại để gọi lại, có ticket và đang trong ca. | Giữ ma trận. |
 | Y02 | TỪ CHỐI | Đồng ý. Gọi lại hành khách không cần số CCCD tài xế. | Giữ ma trận. |
 | Y03 | CẤP MỘT PHẦN | Đồng ý. Có thể dùng giá cước tổng hợp. Tọa độ đón chính xác thuộc lớp Hạn chế. | Giữ ma trận. |
-| Y04 | CẤP | Đồng ý với quyền TOKEN. Khi triển khai, hai tập phải dùng cùng mã thay thế ổn định cho khóa khách hàng để nối được. | Giữ ma trận. |
-| Y05 | CẤP | Đồng ý với mục đích gửi khuyến mãi nếu quy trình gửi lọc những khách đã đồng ý tiếp thị. Ma trận kiểm quyền đọc email và cờ đồng ý. | Giữ ma trận. Kiểm tra cờ ở bước gửi. |
+| Y04 | CẤP | Đồng ý. Yêu cầu nối bảng được gửi trong ca và chỉ nhận TOKEN. Hai tập phải dùng cùng mã thay thế ổn định cho khóa khách hàng để nối được. | Thêm điều kiện `trong_ca` cho quyền TOKEN ở lớp Hạn chế. |
+| Y05 | CẤP | Đồng ý. Marketing nhận token email và đọc cờ đồng ý tiếp thị. Công cụ gửi dùng token để xác định địa chỉ và chỉ gửi cho khách đã đồng ý. | Đổi quyền lớp Mật của marketing sang TOKEN. |
 | Y06 | TỪ CHỐI | Đồng ý. Gửi khuyến mãi không cần tọa độ đón chính xác. | Giữ ma trận. |
 | Y07 | CẤP | Đồng ý. Nhân viên vận hành cần đối chiếu ảnh và số CCCD để duyệt hồ sơ tài xế, có ticket và đang trong ca. | Giữ ma trận. |
 | Y08 | TỪ CHỐI | Đồng ý. Yêu cầu ngoài ca, thiếu ticket và mục đích xếp ca nằm ngoài quyền đọc dữ liệu Hạn chế. | Giữ ma trận. |

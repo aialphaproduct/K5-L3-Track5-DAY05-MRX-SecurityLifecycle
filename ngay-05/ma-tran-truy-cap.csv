@@ -6,10 +6,10 @@ tong_dai_vien,HAN_CHE,KHONG,,
 nha_khoa_hoc_du_lieu,CONG_KHAI,DAY_DU,,
 nha_khoa_hoc_du_lieu,NOI_BO,TONG_HOP,,huan_luyen_mo_hinh_gia;phan_tich_kenh
 nha_khoa_hoc_du_lieu,MAT,TOKEN,,noi_bang_theo_khach
-nha_khoa_hoc_du_lieu,HAN_CHE,TOKEN,,noi_bang_theo_khach
+nha_khoa_hoc_du_lieu,HAN_CHE,TOKEN,trong_ca,noi_bang_theo_khach
 marketing,CONG_KHAI,DAY_DU,,
 marketing,NOI_BO,DAY_DU,,gui_khuyen_mai
-marketing,MAT,DAY_DU,,gui_khuyen_mai
+marketing,MAT,TOKEN,,gui_khuyen_mai
 marketing,HAN_CHE,KHONG,,
 van_hanh_tai_xe,CONG_KHAI,DAY_DU,,
 van_hanh_tai_xe,NOI_BO,DAY_DU,trong_ca,duyet_ho_so_tai_xe;xep_ca_tai_xe
