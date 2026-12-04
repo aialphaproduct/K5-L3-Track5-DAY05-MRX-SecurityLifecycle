@@ -11,9 +11,13 @@
     },
     {
       "loai": "SDT",
-      "mau": ["\\b0\\d{9}\\b"],
+      "mau": [
+        "\\b0\\d{9}\\b",
+        "\\b0\\d{3}[. ]\\d{3}[. ]\\d{3}\\b",
+        "\\+84[ ]?\\d{2}[ ]?\\d{3}[ ]?\\d{4}\\b"
+      ],
       "diem": 0.6,
-      "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ"],
+      "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ", "số"],
       "loai_tru": []
     },
     {
@@ -21,15 +25,15 @@
       "mau": ["\\b0\\d{11}\\b"],
       "diem": 0.7,
       "ngu_canh": ["cccd", "căn cước", "cmnd", "chứng minh"],
-      "loai_tru": ["mã đơn", "mã chuyến"],
+      "loai_tru": ["mã đơn", "mã chuyến", "khiếu nại", "hồ sơ"],
       "kiem_tra": "ma_tinh_cccd"
     },
     {
       "loai": "STK",
       "mau": ["\\b\\d{10,16}\\b"],
       "diem": 0.5,
-      "ngu_canh": ["stk", "số tài khoản", "tài khoản ngân hàng", "chuyển tiền", "nhận tiền"],
-      "loai_tru": ["cccd", "số điện thoại", "mã đơn"],
+      "ngu_canh": ["stk", "số tài khoản", "tài khoản ngân hàng", "chuyển tiền", "nhận tiền", "chủ tài khoản"],
+      "loai_tru": ["cccd", "số điện thoại", "mã đơn", "mã giao dịch", "khiếu nại", "hồ sơ"],
       "kiem_tra": ""
     },
     {
@@ -42,16 +46,21 @@
     },
     {
       "loai": "BIEN_SO",
-      "mau": ["\\b\\d{2}[A-Z][0-9-]{1,2}[.-]\\d{3}[.]\\d{2}\\b", "\\b\\d{2}[A-Z]\\d{1,2}[.-]\\d{5}\\b"],
+      "mau": [
+        "\\b\\d{2}[A-Z][0-9-]{1,2}[.-]\\d{3}[.]\\d{2}\\b",
+        "\\b\\d{2}[A-Z]\\d{1,2}[.-]\\d{5}\\b",
+        "\\b\\d{2}[A-Z]-\\d{3}\\.\\d{2}\\b",
+        "\\b\\d{2}[A-HK-Z]-\\d{3}\\.\\d{2}\\b"
+      ],
       "diem": 0.75,
-      "ngu_canh": ["biển số", "xe", "biển xe", "đăng kiểm"],
+      "ngu_canh": ["biển số", "xe", "biển xe", "đăng kiểm", "trên xe"],
       "loai_tru": []
     },
     {
       "loai": "HO_TEN",
       "mau": ["\\b[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯĂẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼỀỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ][a-zàáâãèéêìíòóôõùúăđĩũơưăạảấầẩẫậắằẳẵặẹẻẽềềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]+( [A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯĂẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼỀỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ][a-zàáâãèéêìíòóôõùúăđĩũơưăạảấầẩẫậắằẳẵặẹẻẽềềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]+){1,3}\\b"],
       "diem": 0.4,
-      "ngu_canh": ["tên", "họ tên", "khách hàng", "tài xế", "người dùng"],
+      "ngu_canh": ["tên", "họ tên", "khách hàng", "tài xế", "người dùng", "khách", "anh", "chị", "chủ tài khoản"],
       "loai_tru": ["thành phố", "quận", "huyện", "tỉnh"]
     }
   ]
