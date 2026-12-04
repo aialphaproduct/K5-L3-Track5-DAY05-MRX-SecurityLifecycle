@@ -1,21 +1,21 @@
 bang,cot,lop,dlcn,can_cu,owner
-hanh_khach,ho_ten,,,,
-hanh_khach,so_dien_thoai,,,,
-hanh_khach,email,,,,
-hanh_khach,ngay_sinh,,,,
-hanh_khach,dong_y_tiep_thi,,,,
-chuyen_di,diem_don_vi_do_kinh_do,,,,
-chuyen_di,lich_su_chuyen,,,,
-chuyen_di,gia_cuoc_vnd,,,,
-thanh_toan,so_the_token,,,,
-thanh_toan,so_the_4_so_cuoi,,,,
-tai_xe,so_cccd,,,,
-tai_xe,anh_cccd,,,,
-tai_xe,anh_khuon_mat,,,,
-tai_xe,bien_so_xe,,,,
-tai_xe,so_tai_khoan_ngan_hang,,,,
-tai_xe,khai_bao_suc_khoe,,,,
-tai_xe,diem_danh_gia,,,,
-ho_tro,noi_dung_chat,,,,
-bao_cao,doanh_thu_theo_kenh_tuan,,,,
-cong_ty,bang_gia_cong_bo,,,,
+hanh_khach,ho_ten,MAT,co_ban,"NĐ 356/2025/NĐ-CP Điều 3 khoản 1 (họ, chữ đệm và tên)",Trưởng khối Vận hành
+hanh_khach,so_dien_thoai,MAT,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 7 (số điện thoại),Trưởng khối Vận hành
+hanh_khach,email,MAT,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (thông tin gắn liền với một người cụ thể); email nhận hóa đơn xác định được khách,Trưởng khối Vận hành
+hanh_khach,ngay_sinh,MAT,co_ban,"NĐ 356/2025/NĐ-CP Điều 3 khoản 2 (ngày, tháng, năm sinh)",Trưởng khối Vận hành
+hanh_khach,dong_y_tiep_thi,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (cờ đồng ý gắn với một khách cụ thể); lộ ra gây hại nhỏ nhưng là bằng chứng đồng ý theo Luật 91/2025/QH15 Điều 9,Trưởng khối Vận hành
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm h (vị trí của cá nhân xác định qua dịch vụ định vị),Trưởng khối Vận hành
+chuyen_di,lich_su_chuyen,HAN_CHE,nhay_cam,"NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm l (dữ liệu theo dõi hành vi, hoạt động sử dụng dịch vụ trên không gian mạng) và điểm h (chuỗi chuyến lộ nơi ở, nơi làm việc)",Trưởng khối Vận hành
+chuyen_di,gia_cuoc_vnd,NOI_BO,khong,Không phải dữ liệu cá nhân khi tách khỏi hành khách và chuyến cụ thể; lộ ra ngoài gây hại nhỏ; owner theo RACI Ngày 2 (đổi hệ số cước: A là Trưởng khối Vận hành),Trưởng khối Vận hành
+thanh_toan,so_the_token,HAN_CHE,nhay_cam,"NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm k (thông tin thẻ ngân hàng); token do cổng thanh toán cấp là dữ liệu đã giả danh, vẫn là dữ liệu cá nhân và dùng được để trừ tiền lặp lại nên xếp HAN_CHE",Trưởng khối Tài chính
+thanh_toan,so_the_4_so_cuoi,MAT,co_ban,"NĐ 356/2025/NĐ-CP Điều 3 khoản 11; bốn số cuối không đủ để giao dịch nên không coi là thông tin thẻ đầy đủ theo Điều 4 khoản 1 điểm k, nhưng gắn với khách nên vẫn là dữ liệu cá nhân",Trưởng khối Tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 7 (số định danh cá nhân); pháp lý là cơ bản nhưng nội bộ xếp HAN_CHE vì lộ ra bị dùng giả mạo danh tính,Trưởng nhóm Quản lý tài xế
+tai_xe,anh_cccd,HAN_CHE,nhay_cam,"NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm i (hình ảnh thẻ căn cước, thẻ căn cước công dân)",Trưởng nhóm Quản lý tài xế
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm đ (dữ liệu sinh trắc học); ảnh dùng đối chiếu danh tính khi đăng nhập nên không chỉ là hình ảnh cá nhân theo Điều 3 khoản 6,Trưởng nhóm Quản lý tài xế
+tai_xe,bien_so_xe,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 7 (số biển số xe); biển số gắn công khai trên xe và hiện cho khách trong chuyến nên lộ ra gây hại nhỏ,Trưởng nhóm Quản lý tài xế
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm k (thông tin tài khoản và giao dịch ngân hàng); chờ Pháp chế xác nhận số tài khoản đứng riêng thuộc điểm k hay Điều 3 khoản 11. Owner theo catalog Ngày 3 (tai_xe_thanh_toan),Trưởng khối Tài chính
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm d (tình trạng sức khỏe),Trưởng nhóm Quản lý tài xế
+tai_xe,diem_danh_gia,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (thông tin gắn với một tài xế cụ thể); dùng nội bộ để xếp chuyến và xét chất lượng,Trưởng nhóm Quản lý tài xế
+ho_tro,noi_dung_chat,MAT,co_ban,"NĐ 356/2025/NĐ-CP Điều 3 khoản 1, 4, 7 (chat chứa họ tên, địa chỉ, số điện thoại); có thể lẫn số căn cước, tài khoản nên chỉ chia sẻ bản đã che bằng scripts/quet_pii.py",Trưởng bộ phận Chăm sóc khách hàng
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,"Số liệu tổng hợp theo kênh và tuần, không gắn với cá nhân; lộ ra ngoài gây hại nhỏ",Trưởng khối Tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,Bảng giá đã duyệt công bố trên website; không phải dữ liệu cá nhân,Trưởng khối Vận hành
