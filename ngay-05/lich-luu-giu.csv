@@ -1,11 +1,11 @@
 tap_du_lieu,thoi_han_thang,tinh_tu,can_cu,khi_het_han,owner,ghi_chu
-anh_cccd_tai_xe,,cuoi_nam_tao,,,,
-anh_khuon_mat_tai_xe,,cuoi_nam_tao,,,,
-chat_ho_tro,,cuoi_nam_tao,,,,
-chung_tu_thanh_toan,,cuoi_nam_tao,,,,
-chuyen_di,,cuoi_nam_tao,,,,
-diem_gps_tho,,cuoi_nam_tao,,,,
-du_lieu_gsht,,cuoi_nam_tao,,,,
-ghi_am_tong_dai,,cuoi_nam_tao,,,,
-hinh_anh_lai_xe,,cuoi_nam_tao,,,,
-log_dang_nhap,,cuoi_nam_tao,,,,
+anh_cccd_tai_xe,24,cuoi_nam_tao,"Không có sàn luật. Mục đích: xác minh danh tính khi duyệt hồ sơ tài xế (eKYC); dữ liệu nhạy cảm theo NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm i nên giữ ngắn; chờ Pháp chế xác nhận; thời hạn công khai trước khi thu và hủy khi hết hạn theo Luật 19/2023/QH15 Điều 16, 17, 20",XOA,Trưởng nhóm Quản lý tài xế,Lệnh giữ pháp lý năm 2020 (thanh tra thuế) đã hết hiệu lực 2025-06-30 nên năm 2020 xóa theo lịch. Câu hỏi Pháp chế: có được giữ ảnh căn cước của tài xế đã nghỉ sau khi xác minh xong không?
+anh_khuon_mat_tai_xe,12,cuoi_nam_tao,"Không có sàn luật. Mục đích: đối chiếu danh tính khi đăng nhập; dữ liệu sinh trắc học theo NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm đ nên giữ ngắn nhất; chờ Pháp chế xác nhận; thời hạn công khai trước khi thu và hủy khi hết hạn theo Luật 19/2023/QH15 Điều 16, 17, 20",XOA,Trưởng nhóm Quản lý tài xế,"Tài xế nghỉ việc thì xóa mẫu khuôn mặt ngay, không chờ hết hạn"
+chat_ho_tro,24,cuoi_nam_tao,"Không có sàn luật. Mục đích: giải quyết khiếu nại và kiểm tra chất lượng tổng đài; chờ Pháp chế xác nhận; thời hạn công khai trước khi thu và hủy khi hết hạn theo Luật 19/2023/QH15 Điều 16, 17, 20",AN_DANH,Trưởng bộ phận Chăm sóc khách hàng,Hết hạn thì che dữ liệu cá nhân (quet_pii.py) rồi giữ bản ẩn danh để đo chất lượng. Năm 2022 đang giữ pháp lý (vụ kiện tai nạn 8/2022)
+chung_tu_thanh_toan,120,cuoi_nam_tao,Nghị định 174/2016/NĐ-CP Điều 13: chứng từ kế toán dùng trực tiếp ghi sổ lưu tối thiểu 10 năm (120 tháng),XOA,Trưởng khối Tài chính,Hết hạn thì Kế toán trưởng lập hội đồng tiêu hủy và biên bản; đang có thanh tra hay tranh chấp thì Pháp chế đặt lệnh giữ trước
+chuyen_di,36,cuoi_nam_tao,Nghị định 158/2024/NĐ-CP Điều 18 khoản 2 điểm c: đơn vị dùng hợp đồng vận tải điện tử lưu dữ liệu hợp đồng điện tử tối thiểu 03 năm (36 tháng); xem thêm Điều 7 khoản 6,AN_DANH,Trưởng khối Vận hành,"Hết hạn thì bỏ hành khách, tài xế và tọa độ chính xác, chỉ giữ số liệu chuyến tổng hợp cho phân tích"
+diem_gps_tho,12,cuoi_nam_tao,"Không có sàn luật: điểm GPS lấy từ app tài xế, không phải thiết bị GSHT nên không áp Thông tư 71/2024/TT-BCA. Mục đích: điều phối, tính cước, xử lý khiếu nại cước; vị trí là dữ liệu nhạy cảm theo NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm h; chờ Pháp chế xác nhận; thời hạn công khai trước khi thu và hủy khi hết hạn theo Luật 19/2023/QH15 Điều 16, 17, 20",XOA,Trưởng khối Vận hành,Không ẩn danh vì quỹ đạo GPS 5 giây dễ bị nhận diện lại. Câu hỏi Pháp chế: GPS app năm 2022 có cần lệnh giữ theo vụ kiện tai nạn 8/2022 như du_lieu_gsht không?
+du_lieu_gsht,12,cuoi_nam_tao,Thông tư 71/2024/TT-BCA Điều 11 khoản 5: đơn vị kinh doanh vận tải lưu dữ liệu thiết bị giám sát hành trình tối thiểu 01 năm (12 tháng tính sau cuối năm phát sinh nên mọi bản ghi đều giữ đủ 1 năm),XOA,Trưởng khối Vận hành,Năm 2022 đang giữ pháp lý (dữ liệu hành trình là chứng cứ vụ kiện tai nạn 8/2022)
+ghi_am_tong_dai,12,cuoi_nam_tao,"Không có sàn luật. Mục đích: giải quyết khiếu nại và đào tạo tổng đài viên; chờ Pháp chế xác nhận; thời hạn công khai trước khi thu và hủy khi hết hạn theo Luật 19/2023/QH15 Điều 16, 17, 20",XOA,Trưởng bộ phận Chăm sóc khách hàng,Năm 2022 đang giữ pháp lý (vụ kiện tai nạn 8/2022). Không ẩn danh được vì giọng nói vẫn nhận ra người
+hinh_anh_lai_xe,3,cuoi_nam_tao,Thông tư 71/2024/TT-BCA Điều 11 khoản 5: đơn vị kinh doanh vận tải lưu dữ liệu thiết bị ghi nhận hình ảnh người lái xe tối thiểu 03 tháng,XOA,Trưởng khối Vận hành,Giữ đúng sàn để tối thiểu hóa ảnh camera trong cabin. Câu hỏi Pháp chế: ảnh camera năm 2022 có cần lệnh giữ theo vụ kiện tai nạn 8/2022 không?
+log_dang_nhap,24,cuoi_nam_tao,Nghị định 53/2022/NĐ-CP Điều 27 khoản 3: nhật ký hệ thống phục vụ điều tra vi phạm an ninh mạng lưu tối thiểu 12 tháng; công ty chọn 24 tháng để rà quyền dữ liệu HAN_CHE và điều tra sự cố,XOA,Giám đốc An toàn thông tin (CISO),Bộ phận vận hành hệ thống chỉ là custodian chạy lệnh xóa
